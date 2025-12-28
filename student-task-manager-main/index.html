@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager | Login</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <main class="container">
+        <section class="auth-card">
+            <header class="auth-header">
+                <i class="fas fa-tasks logo-icon" aria-hidden="true"></i>
+                <h1>Student Task Manager</h1>
+                <p class="subtitle">Organize your tasks efficiently</p>
+            </header>
+
+            <form id="loginForm" aria-label="Login form">
+                <div class="form-group">
+                    <label for="username">
+                        <i class="fas fa-user" aria-hidden="true"></i> Username
+                    </label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username"
+                        placeholder="Enter your username" 
+                        required
+                        autocomplete="username"
+                        aria-required="true"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">
+                        <i class="fas fa-lock" aria-hidden="true"></i> Password
+                    </label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password"
+                        placeholder="Enter your password" 
+                        required
+                        autocomplete="current-password"
+                        aria-required="true"
+                    >
+                </div>
+
+                <div class="form-options">
+                    <label class="checkbox">
+                        <input 
+                            type="checkbox" 
+                            id="remember" 
+                            name="remember"
+                            aria-label="Remember me"
+                        >
+                        <span>Remember me</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="fas fa-sign-in-alt" aria-hidden="true"></i> Login
+                </button>
+            </form>
+
+            <footer class="demo-credentials">
+                <p><strong>Demo Credentials:</strong> user / pass123</p>
+            </footer>
+        </section>
+    </main>
+
+    <script src="./assets/js/auth.js"></script>
+</body>
+</html>
